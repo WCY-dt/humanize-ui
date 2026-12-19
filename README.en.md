@@ -2,7 +2,7 @@
 
 [简体中文](README.md) · [Download ZIP](https://github.com/WCY-dt/humanize-ui/releases/latest/download/humanize-ui.zip)
 
-I collected the changes I keep asking AI coding assistants to make to SaaS web apps and turned them into an [Agent Skill](skills/humanize-ui/SKILL.md). Each of the [54 design checks](#54-design-checks) has a before-and-after screenshot.
+I collected the changes I keep asking AI coding assistants to make to SaaS web apps and turned them into an [Agent Skill](skills/humanize-ui/SKILL.md). Each of the [56 design checks](#56-design-checks) has a before-and-after screenshot.
 
 ## Install
 
@@ -53,7 +53,7 @@ Suggest changes without editing files.
 ```
 
 ```text
-/humanize-ui Fix the file list. The draft and print versions look identical after truncation.
+/humanize-ui Fix the file list. The truncated names hide which PDF I can send to the client.
 Keep sorting and multi-select intact.
 ```
 
@@ -62,7 +62,7 @@ $humanize-ui Build a dispatch page with our existing components.
 Help warehouse staff find orders that are about to miss pickup.
 ```
 
-## 54 design checks
+## 56 design checks
 
 Expand a check to see the original on the left and the revision on the right. The examples and [rule files](skills/humanize-ui/SKILL.md) are in Chinese. The skill asks the agent to respond in your language.
 
@@ -104,7 +104,18 @@ Expand a check to see the original on the left and the revision on the right. Th
 </details>
 
 <details>
-<summary><b>04</b>　Give the email signature editor room. An empty margin doesn't need a sidebar full of tips.</summary>
+<summary><b>04</b>　Show the estimated wait of 24 minutes. Put the calculation behind the info icon and drop the redundant disclaimer.</summary>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/waitTime-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="docs/images/waitTime-light.png">
+  <img alt="The queue ticket shows a 24-minute wait. A tooltip explains the estimate of three minutes per table with eight tables ahead." src="docs/images/waitTime-light.png" width="844">
+</picture>
+
+</details>
+
+<details>
+<summary><b>05</b>　Give the email signature editor room. An empty margin doesn't need a sidebar full of tips.</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/signature-dark.png">
@@ -115,29 +126,29 @@ Expand a check to see the original on the left and the revision on the right. Th
 </details>
 
 <details>
-<summary><b>05</b>　Show which orders are close to missing pickup and provide a way to process them.</summary>
+<summary><b>06</b>　Let the warehouse team go straight to the three orders about to miss their deadline.</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/shipping-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="docs/images/shipping-light.png">
-  <img alt="Six metrics give way to a deadline and an action for three urgent orders." src="docs/images/shipping-light.png" width="844">
+  <img alt="The revised screen shows the first deadline at 15:40 and a button to process the three urgent orders." src="docs/images/shipping-light.png" width="844">
 </picture>
 
 </details>
 
 <details>
-<summary><b>06</b>　“Waits were 3 minutes shorter than last week” gives a baseline that “↓ 20%” leaves out.</summary>
+<summary><b>07</b>　“3 minutes less than last week” saves patients a calculation and tells them what changed.</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/trend-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="docs/images/trend-light.png">
-  <img alt="The comparison shows last week's 15 minutes and this week's 12 minutes." src="docs/images/trend-light.png" width="844">
+  <img alt="The revised wait time reads 12 minutes this week, down 3 minutes from last week. The other counts lose their trend arrows." src="docs/images/trend-light.png" width="844">
 </picture>
 
 </details>
 
 <details>
-<summary><b>07</b>　Use article covers to tell stories apart. Identical file icons give no clues.</summary>
+<summary><b>08</b>　Use article covers to tell stories apart. Identical file icons give no clues.</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/gallery-dark.png">
@@ -150,7 +161,7 @@ Expand a check to see the original on the left and the revision on the right. Th
 ### Design system
 
 <details>
-<summary><b>08</b>　Choose a small set of type styles, colors and dimensions. Reuse them across related controls.</summary>
+<summary><b>09</b>　Choose a small set of type styles, colors and dimensions. Reuse them across related controls.</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/tokens-dark.png">
@@ -161,7 +172,7 @@ Expand a check to see the original on the left and the revision on the right. Th
 </details>
 
 <details>
-<summary><b>09</b>　Use spacing to group controls. This form uses 4, 12 and 24 px gaps for three levels of separation.</summary>
+<summary><b>10</b>　Use spacing to group controls. This form uses 4, 12 and 24 px gaps for three levels of separation.</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/spacing-dark.png">
@@ -172,7 +183,7 @@ Expand a check to see the original on the left and the revision on the right. Th
 </details>
 
 <details>
-<summary><b>10</b>　Style form controls consistently while preserving native keyboard behavior and visible focus.</summary>
+<summary><b>11</b>　Style form controls consistently while preserving native keyboard behavior and visible focus.</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/form-dark.png">
@@ -185,7 +196,7 @@ Expand a check to see the original on the left and the revision on the right. Th
 ### Information hierarchy
 
 <details>
-<summary><b>11</b>　Make the amount due easier to spot than discounts and reward points.</summary>
+<summary><b>12</b>　Make the amount due easier to spot than discounts and reward points.</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/focus-dark.png">
@@ -196,7 +207,7 @@ Expand a check to see the original on the left and the revision on the right. Th
 </details>
 
 <details>
-<summary><b>12</b>　Keep the heading structure intact while giving the storage reading more visual weight than the page title.</summary>
+<summary><b>13</b>　Keep the heading structure intact while giving the storage reading more visual weight than the page title.</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/hierarchy-dark.png">
@@ -207,7 +218,7 @@ Expand a check to see the original on the left and the revision on the right. Th
 </details>
 
 <details>
-<summary><b>13</b>　When a meeting moves, bolding the new room name can be enough.</summary>
+<summary><b>14</b>　When a meeting moves, bolding the new room name can be enough.</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/emphasis-dark.png">
@@ -218,18 +229,18 @@ Expand a check to see the original on the left and the revision on the right. Th
 </details>
 
 <details>
-<summary><b>14</b>　Soften the timestamp so the message stands out. Keep both legible.</summary>
+<summary><b>15</b>　Soften the timestamp so the message stands out. Keep both legible.</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/tone-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="docs/images/tone-light.png">
-  <img alt="Message text is darker than the secondary timestamp in the light theme." src="docs/images/tone-light.png" width="844">
+  <img alt="The message has stronger contrast than its timestamp." src="docs/images/tone-light.png" width="844">
 </picture>
 
 </details>
 
 <details>
-<summary><b>15</b>　Arrange stations and times in travel order. Omit labels when position already conveys their meaning.</summary>
+<summary><b>16</b>　Arrange stations and times in travel order. Omit labels when position already conveys their meaning.</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/ticket-dark.png">
@@ -240,7 +251,7 @@ Expand a check to see the original on the left and the revision on the right. Th
 </details>
 
 <details>
-<summary><b>16</b>　Reserve a badge for the pending review. The author, date and comment count can stay plain.</summary>
+<summary><b>17</b>　Reserve a badge for the pending review. The author, date and comment count can stay plain.</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/badges-dark.png">
@@ -251,7 +262,7 @@ Expand a check to see the original on the left and the revision on the right. Th
 </details>
 
 <details>
-<summary><b>17</b>　Export formats are alternatives. Numbering them makes them look like steps.</summary>
+<summary><b>18</b>　Export formats are alternatives. Numbering them makes them look like steps.</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/numbers-dark.png">
@@ -264,18 +275,18 @@ Expand a check to see the original on the left and the revision on the right. Th
 ### Layout and spacing
 
 <details>
-<summary><b>18</b>　Keep each event's time close to its venue and leave a larger gap between events.</summary>
+<summary><b>19</b>　Keep each event's time close to its venue and leave a larger gap between events.</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/group-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="docs/images/group-light.png">
-  <img alt="Two workshops are separated by a larger gap than the one above each venue." src="docs/images/group-light.png" width="844">
+  <img alt="A larger gap separates the talk from the souvenir sale. Each venue sits just below its event." src="docs/images/group-light.png" width="844">
 </picture>
 
 </details>
 
 <details>
-<summary><b>19</b>　Give the notification switch space to operate. Keep the login history compact.</summary>
+<summary><b>20</b>　Give the notification switch space to operate. Keep the login history compact.</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/density-dark.png">
@@ -286,7 +297,7 @@ Expand a check to see the original on the left and the revision on the right. Th
 </details>
 
 <details>
-<summary><b>20</b>　On wide settings pages, place the section description beside the controls.</summary>
+<summary><b>21</b>　On wide settings pages, place the section description beside the controls.</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/columns-dark.png">
@@ -297,7 +308,7 @@ Expand a check to see the original on the left and the revision on the right. Th
 </details>
 
 <details>
-<summary><b>21</b>　Align the page heading, file rows and footer actions to a shared edge.</summary>
+<summary><b>22</b>　Align the page heading, file rows and footer actions to a shared edge.</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/align-dark.png">
@@ -308,7 +319,7 @@ Expand a check to see the original on the left and the revision on the right. Th
 </details>
 
 <details>
-<summary><b>22</b>　Keep a switch near its label, even when the row spans a wide screen.</summary>
+<summary><b>23</b>　Keep a switch near its label, even when the row spans a wide screen.</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/switches-dark.png">
@@ -319,7 +330,7 @@ Expand a check to see the original on the left and the revision on the right. Th
 </details>
 
 <details>
-<summary><b>23</b>　Once the icon box is centered, check the visible shape against the text.</summary>
+<summary><b>24</b>　Once the icon box is centered, check the visible shape against the text.</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/center-dark.png">
@@ -330,7 +341,7 @@ Expand a check to see the original on the left and the revision on the right. Th
 </details>
 
 <details>
-<summary><b>24</b>　Condense repeated navigation and stats to fit more files above the fold.</summary>
+<summary><b>25</b>　Condense repeated navigation and stats to fit more files above the fold.</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/workspace-dark.png">
@@ -341,7 +352,7 @@ Expand a check to see the original on the left and the revision on the right. Th
 </details>
 
 <details>
-<summary><b>25</b>　Constrain long text, but let the calendar timeline use the available width.</summary>
+<summary><b>26</b>　Constrain long text, but let the calendar timeline use the available width.</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/width-dark.png">
@@ -352,7 +363,7 @@ Expand a check to see the original on the left and the revision on the right. Th
 </details>
 
 <details>
-<summary><b>26</b>　A profile photo can straddle the cover and bio, freeing a row.</summary>
+<summary><b>27</b>　A profile photo can straddle the cover and bio, freeing a row.</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/profile-dark.png">
@@ -365,7 +376,7 @@ Expand a check to see the original on the left and the revision on the right. Th
 ### Color
 
 <details>
-<summary><b>27</b>　Choose default, hover and pressed colors from the same scale.</summary>
+<summary><b>28</b>　Choose default, hover and pressed colors from the same scale.</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/scale-dark.png">
@@ -376,7 +387,7 @@ Expand a check to see the original on the left and the revision on the right. Th
 </details>
 
 <details>
-<summary><b>28</b>　Take a cue from the product. Leaf green fits this florist's order form.</summary>
+<summary><b>29</b>　Take a cue from the product. Leaf green fits this florist's order form.</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/theme-dark.png">
@@ -387,7 +398,7 @@ Expand a check to see the original on the left and the revision on the right. Th
 </details>
 
 <details>
-<summary><b>29</b>　Highlight the category over budget. The others can share a color.</summary>
+<summary><b>30</b>　Highlight the category over budget. The others can share a color.</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/accent-dark.png">
@@ -398,23 +409,23 @@ Expand a check to see the original on the left and the revision on the right. Th
 </details>
 
 <details>
-<summary><b>30</b>　Reserve red for the final destructive action. Label it “Delete file” so the consequence is clear.</summary>
+<summary><b>31</b>　Use a neutral Cancel button and reserve red for the final Delete file action.</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/danger-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="docs/images/danger-light.png">
-  <img alt="The final button names the file deletion action. Cancel stays neutral." src="docs/images/danger-light.png" width="844">
+  <img alt="The file name and Cancel button lose their accent colors. Delete file stays red." src="docs/images/danger-light.png" width="844">
 </picture>
 
 </details>
 
 <details>
-<summary><b>31</b>　Keep the gradient on the album art and use solid colors for the title and background.</summary>
+<summary><b>32</b>　Keep the gradient on the album art and use solid colors for the title and background.</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/gradient-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="docs/images/gradient-light.png">
-  <img alt="The sunset gradient stays on the album cover, leaving the text easy to read." src="docs/images/gradient-light.png" width="844">
+  <img alt="The gradient stays on the penguin album cover. The title, background and play button use solid colors." src="docs/images/gradient-light.png" width="844">
 </picture>
 
 </details>
@@ -422,7 +433,7 @@ Expand a check to see the original on the left and the revision on the right. Th
 ### Typography and tables
 
 <details>
-<summary><b>32</b>　Set the book title in a serif face and align page numbers with tabular figures.</summary>
+<summary><b>33</b>　Set the book title in a serif face and align page numbers with tabular figures.</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/fonts-dark.png">
@@ -433,7 +444,7 @@ Expand a check to see the original on the left and the revision on the right. Th
 </details>
 
 <details>
-<summary><b>33</b>　Use type, tracking and spacing to distinguish headings. Drop the extra icon and badge above the title.</summary>
+<summary><b>34</b>　Use type, tracking and spacing to distinguish headings. Drop the extra icon and badge above the title.</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/titles-dark.png">
@@ -444,7 +455,7 @@ Expand a check to see the original on the left and the revision on the right. Th
 </details>
 
 <details>
-<summary><b>34</b>　Limit line length, increase leading on wider paragraphs and tighten large, bold headlines.</summary>
+<summary><b>35</b>　Limit line length, increase leading on wider paragraphs and tighten large, bold headlines.</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/leading-dark.png">
@@ -455,40 +466,40 @@ Expand a check to see the original on the left and the revision on the right. Th
 </details>
 
 <details>
-<summary><b>35</b>　Left-align long instructions so readers can find the start of each line.</summary>
+<summary><b>36</b>　Left-align long notices so readers can find the start of each line.</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/paragraph-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="docs/images/paragraph-light.png">
-  <img alt="Every line of the pickup instructions starts at the same edge." src="docs/images/paragraph-light.png" width="844">
+  <img alt="The lines of the library’s lost-and-found notice now share a left edge." src="docs/images/paragraph-light.png" width="844">
 </picture>
 
 </details>
 
 <details>
-<summary><b>36</b>　Keep cancellation terms legible. Adjust contrast before shrinking text.</summary>
+<summary><b>37</b>　Keep refund terms legible. Adjust contrast before shrinking text.</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/small-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="docs/images/small-light.png">
-  <img alt="The cancellation deadline stays readable under the class date." src="docs/images/small-light.png" width="844">
+  <img alt="The refund policy below the ticket price is readable at the regular text size." src="docs/images/small-light.png" width="844">
 </picture>
 
 </details>
 
 <details>
-<summary><b>37</b>　When filenames differ at the end, truncate the middle to preserve the version and extension.</summary>
+<summary><b>38</b>　Both filenames end in v7.pdf. Truncate the middle so readers can tell the client copy from the internal notes.</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/filename-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="docs/images/filename-light.png">
-  <img alt="The truncated filenames retain v1.pdf and v3.pdf." src="docs/images/filename-light.png" width="844">
+  <img alt="The two truncated PDFs now show different endings, 给客户_v7.pdf for the client and 内部吐槽_v7.pdf for internal comments." src="docs/images/filename-light.png" width="844">
 </picture>
 
 </details>
 
 <details>
-<summary><b>38</b>　Right-align amounts. Give product details a second line beneath the item name.</summary>
+<summary><b>39</b>　Right-align amounts. Give product details a second line beneath the item name.</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/table-dark.png">
@@ -501,7 +512,7 @@ Expand a check to see the original on the left and the revision on the right. Th
 ### Borders, corners and shadows
 
 <details>
-<summary><b>39</b>　Align receipt columns and tint the total row. Each dish can do without its own border.</summary>
+<summary><b>40</b>　Align receipt columns and tint the total row. Each dish can do without its own border.</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/borders-dark.png">
@@ -512,7 +523,7 @@ Expand a check to see the original on the left and the revision on the right. Th
 </details>
 
 <details>
-<summary><b>40</b>　Save the colored left border for the missing attachment warning.</summary>
+<summary><b>41</b>　Save the colored left border for the missing attachment warning.</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/stripe-dark.png">
@@ -523,7 +534,7 @@ Expand a check to see the original on the left and the revision on the right. Th
 </details>
 
 <details>
-<summary><b>41</b>　Scale corner radii to the controls. Input fields and buttons don't all need pill shapes.</summary>
+<summary><b>42</b>　Scale corner radii to the controls. Input fields and buttons don't all need pill shapes.</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/radius-dark.png">
@@ -534,7 +545,7 @@ Expand a check to see the original on the left and the revision on the right. Th
 </details>
 
 <details>
-<summary><b>42</b>　Keep rounded containers to two levels where possible. Covers and alignment already separate tracks.</summary>
+<summary><b>43</b>　Keep rounded containers to two levels where possible. Covers and alignment already separate tracks.</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/nested-dark.png">
@@ -545,7 +556,7 @@ Expand a check to see the original on the left and the revision on the right. Th
 </details>
 
 <details>
-<summary><b>43</b>　Give the open menu a shadow to show that it floats above the list.</summary>
+<summary><b>44</b>　Give the open menu a shadow to show that it floats above the list.</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/shadow-dark.png">
@@ -558,7 +569,7 @@ Expand a check to see the original on the left and the revision on the right. Th
 ### Icons, images and decoration
 
 <details>
-<summary><b>44</b>　A small icon can look heavy when enlarged. At larger sizes, choose a more detailed illustration.</summary>
+<summary><b>45</b>　A small icon can look heavy when enlarged. At larger sizes, choose a more detailed illustration.</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/iconSize-dark.png">
@@ -569,7 +580,7 @@ Expand a check to see the original on the left and the revision on the right. Th
 </details>
 
 <details>
-<summary><b>45</b>　Use a background only for the selected tool.</summary>
+<summary><b>46</b>　Use a background only for the selected tool.</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/iconBox-dark.png">
@@ -580,23 +591,23 @@ Expand a check to see the original on the left and the revision on the right. Th
 </details>
 
 <details>
-<summary><b>46</b>　Add a fine outline where an image blends into the page. Check both light and dark themes.</summary>
+<summary><b>47</b>　Add a fine outline where an image blends into the page. Check both light and dark themes.</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/edges-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="docs/images/edges-light.png">
-  <img alt="A fine outline separates the light and dark logo previews from their surroundings." src="docs/images/edges-light.png" width="844">
+  <img alt="A fine outline separates the light and dark headphone photos from their backgrounds." src="docs/images/edges-light.png" width="844">
 </picture>
 
 </details>
 
 <details>
-<summary><b>47</b>　A ticket stub and perforation give a cinema ticket more character than a generic play icon.</summary>
+<summary><b>48</b>　Small details can be purely decorative. A perforated stub makes this ticket look like one from the cinema.</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/decoration-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="docs/images/decoration-light.png">
-  <img alt="A cinema ticket with a perforated stub replaces a generic play card." src="docs/images/decoration-light.png" width="844">
+  <img alt="A movie ticket gains a skyline illustration and a perforated stub." src="docs/images/decoration-light.png" width="844">
 </picture>
 
 </details>
@@ -604,7 +615,7 @@ Expand a check to see the original on the left and the revision on the right. Th
 ### Interactions
 
 <details>
-<summary><b>48</b>　Navigation links can lose the arrows. Inline links should be recognizable before hover.</summary>
+<summary><b>49</b>　Navigation links can lose the arrows. Inline links should be recognizable before hover.</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/links-dark.png">
@@ -615,7 +626,7 @@ Expand a check to see the original on the left and the revision on the right. Th
 </details>
 
 <details>
-<summary><b>49</b>　Give Publish priority over Save draft and Cancel.</summary>
+<summary><b>50</b>　Give Publish priority over Save draft and Cancel.</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/priority-dark.png">
@@ -626,7 +637,7 @@ Expand a check to see the original on the left and the revision on the right. Th
 </details>
 
 <details>
-<summary><b>50</b>　In transit is a status. View delivery details is the action.</summary>
+<summary><b>51</b>　In transit is a status. View delivery details is the action.</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/affordance-dark.png">
@@ -637,7 +648,7 @@ Expand a check to see the original on the left and the revision on the right. Th
 </details>
 
 <details>
-<summary><b>51</b>　Rename albums directly in the list to avoid stacking two dialogs.</summary>
+<summary><b>52</b>　Rename albums directly in the list to avoid stacking two dialogs.</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/modal-dark.png">
@@ -648,7 +659,36 @@ Expand a check to see the original on the left and the revision on the right. Th
 </details>
 
 <details>
-<summary><b>52</b>　Let people check off a task without leaving the list.</summary>
+<summary><b>53</b>　A page number takes one field. Fit the dialog to its contents and check the menu and drawer too.</summary>
+
+Open the menu next to the Tools button. Make the entire row clickable, including the space beside the label.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/reader-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="docs/images/reader-light.png">
+  <img alt="After the change, hovering to the right of Contents highlights the entire row. Clicking there opens the drawer." src="docs/images/reader-light.png" width="844">
+</picture>
+
+Right-align the page numbers in the contents drawer and highlight the current chapter.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/reader-contents-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="docs/images/reader-contents-light.png">
+  <img alt="The contents drawer highlights the current chapter on page 86 and lines up the page numbers on the right." src="docs/images/reader-contents-light.png" width="844">
+</picture>
+
+Size the dialog to fit the input and buttons. Show the total page count next to the input.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/reader-jump-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="docs/images/reader-jump-light.png">
+  <img alt="The smaller dialog shows the total page count beside the input and leaves the book visible behind it." src="docs/images/reader-jump-light.png" width="844">
+</picture>
+
+</details>
+
+<details>
+<summary><b>54</b>　Let people check off a task without leaving the list.</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/steps-dark.png">
@@ -659,7 +699,7 @@ Expand a check to see the original on the left and the revision on the right. Th
 </details>
 
 <details>
-<summary><b>53</b>　Confirm a save on the button itself and skip the extra toast.</summary>
+<summary><b>55</b>　Confirm a save on the button itself and skip the extra toast.</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/toast-dark.png">
@@ -670,7 +710,7 @@ Expand a check to see the original on the left and the revision on the right. Th
 </details>
 
 <details>
-<summary><b>54</b>　Offer Clear search for no results and Create folder for first use.</summary>
+<summary><b>56</b>　Offer Clear search for no results and Create folder for first use.</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/empty-dark.png">

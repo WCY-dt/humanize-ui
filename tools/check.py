@@ -7,9 +7,9 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 ROOT = Path(__file__).resolve().parents[1]
 SKILL = ROOT / "skills" / "humanize-ui"
 GROUPS = {
-    "references/foundations.md": (7, 3, 7),
+    "references/foundations.md": (8, 3, 7),
     "references/layout.md": (9, 5, 7),
-    "references/components.md": (5, 4, 7),
+    "references/components.md": (5, 4, 8),
 }
 FILES = {"SKILL.md", "agents/openai.yaml", "LICENSE", *GROUPS}
 
@@ -21,6 +21,29 @@ def require(ok, message):
 
 def read(path):
     return path.read_text(encoding="utf-8")
+
+
+def examples(doc, count):
+    text = read(doc)
+    rows = re.findall(r"<summary><b>(\d+)</b>.*?</summary>(.*?)</details>", text, re.S)
+    require([key for key, _ in rows] == [f"{i:02}" for i in range(1, count + 1)],
+            f"Check numbering in {doc.name}")
+    result = {}
+    for key, body in rows:
+        names = []
+        for picture in re.findall(r"<picture>(.*?)</picture>", body, re.S):
+            sources = re.findall(r'prefers-color-scheme: (\w+)\)" srcset="([^"]+)"', picture)
+            fallback = re.search(r'<img [^>]*src="docs/images/([\w-]+)-light\.png"', picture)
+            require(fallback, f"Missing fallback image in {doc.name} #{key}")
+            name = fallback[1]
+            for theme in ("dark", "light"):
+                path = f"docs/images/{name}-{theme}.png"
+                require((theme, path) in sources and (ROOT / path).is_file(),
+                        f"Missing {path} in {doc.name} #{key}")
+            names.append(name)
+        require(names, f"Missing comparison in {doc.name} #{key}")
+        result[key] = names
+    return result
 
 
 def check():
@@ -55,7 +78,10 @@ def check():
             ids = re.findall(r"^- \*\*(\d{2}) · [^*\n]+\*\*\s+\S", group, re.M)
             expected = [f"{i:02}" for i in range(next_id, next_id + count)]
             require(ids == expected, f"Check IDs in {name}: expected {expected}, got {ids}")
+            require(f"{expected[0]}–{expected[-1]}" in entry, f"Stale SKILL.md range for {name}")
             next_id += count
+    require(examples(docs[0], next_id - 1) == examples(docs[1], next_id - 1),
+            "The two READMEs use different comparisons")
     print(f"Verified {next_id - 1} checks in {sum(map(len, GROUPS.values()))} groups.")
 
 

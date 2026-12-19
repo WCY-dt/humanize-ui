@@ -2,7 +2,7 @@
 
 [English](README.en.md) · [下载 ZIP](https://github.com/WCY-dt/humanize-ui/releases/latest/download/humanize-ui.zip)
 
-我把平时用 AI 做网页时反复要改的地方整理成了一个 [Skill](skills/humanize-ui/SKILL.md)，主要用来减少 SaaS Web App 的 AI 味儿。共 [54 条设计建议](#54-条设计建议)，每条都配了修改前后的截图。
+我把平时用 AI 做网页时反复要改的地方整理成了一个 [Skill](skills/humanize-ui/SKILL.md)，主要用来减少 SaaS Web App 的 AI 味儿。共 [56 条设计建议](#56-条设计建议)，每条都配了修改前后的截图。
 
 ## 安装
 
@@ -52,7 +52,7 @@ $humanize-ui 看看这张设置页截图，哪些地方有 AI 味儿？先别改
 ```
 
 ```text
-/humanize-ui 改一下文件列表。现在初稿和送印稿的文件名截断后看起来一模一样。
+/humanize-ui 改一下文件列表。两份附件都只显示了开头，我分不清哪份是给客户的。
 保留原来的排序和多选功能。
 ```
 
@@ -60,7 +60,7 @@ $humanize-ui 看看这张设置页截图，哪些地方有 AI 味儿？先别改
 $humanize-ui 用项目现有的组件写一个发货页，方便仓库人员优先处理快超时的订单。
 ```
 
-## 54 条设计建议
+## 56 条设计建议
 
 点击任意一条展开对照图。左边是修改前，右边是修改后。编号与 [Skill 里的规则](skills/humanize-ui/SKILL.md) 一致。
 
@@ -102,7 +102,18 @@ $humanize-ui 用项目现有的组件写一个发货页，方便仓库人员优�
 </details>
 
 <details>
-<summary><b>04</b>　邮件签名编辑器旁边留点空白也没关系，没必要再塞一栏使用技巧。</summary>
+<summary><b>04</b>　排队票上写了「预计等位 24 分钟」，就不用再解释什么叫预计等位。怎么算的，放在旁边的 ⓘ 里。</summary>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/waitTime-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="docs/images/waitTime-light.png">
+  <img alt="改进前，排队票下方堆了一整段说明。改进后，悬停在信息图标上可看到前面有 8 桌，每桌约等 3 分钟。" src="docs/images/waitTime-light.png" width="844">
+</picture>
+
+</details>
+
+<details>
+<summary><b>05</b>　邮件签名编辑器旁边留点空白也没关系，没必要再塞一栏使用技巧。</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/signature-dark.png">
@@ -113,7 +124,7 @@ $humanize-ui 用项目现有的组件写一个发货页，方便仓库人员优�
 </details>
 
 <details>
-<summary><b>05</b>　发货页上，告诉用户哪 3 单快超时、去哪儿处理，比列出 6 个统计数字有用。</summary>
+<summary><b>06</b>　待发货的 24 单里，有 3 单快超时了。把这 3 单挑出来，让仓库人员能直接处理。</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/shipping-dark.png">
@@ -124,23 +135,23 @@ $humanize-ui 用项目现有的组件写一个发货页，方便仓库人员优�
 </details>
 
 <details>
-<summary><b>06</b>　「比上周少等了 3 分钟」比一个没有参照的「↓ 20%」清楚。</summary>
+<summary><b>07</b>　候诊时间写「比上周少 3 分钟」，省得患者自己换算「↓ 20%」。</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/trend-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="docs/images/trend-light.png">
-  <img alt="改进前，不知道和哪天比。改进后，比上周少等了 3 分钟。" src="docs/images/trend-light.png" width="844">
+  <img alt="改进前，每个数字都配涨跌幅。改进后，比上周少等了 3 分钟。" src="docs/images/trend-light.png" width="844">
 </picture>
 
 </details>
 
 <details>
-<summary><b>07</b>　文章有封面就用封面。三个相同的文件图标帮不了用户找文章。</summary>
+<summary><b>08</b>　文章有封面就用封面。三个相同的文件图标帮不了用户找文章。</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/gallery-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="docs/images/gallery-light.png">
-  <img alt="改进前，三份文件长得一样。改进后，根据封面认出文章。" src="docs/images/gallery-light.png" width="844">
+  <img alt="改进前，每篇文章用同一个图标。改进后，根据封面认出文章。" src="docs/images/gallery-light.png" width="844">
 </picture>
 
 </details>
@@ -148,7 +159,7 @@ $humanize-ui 用项目现有的组件写一个发货页，方便仓库人员优�
 ### 设计规范与一致性
 
 <details>
-<summary><b>08</b>　先定好字体、颜色和组件尺寸。同类控件复用同一组取值。</summary>
+<summary><b>09</b>　先定好字体、颜色和组件尺寸。同类控件复用同一组取值。</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/tokens-dark.png">
@@ -159,7 +170,7 @@ $humanize-ui 用项目现有的组件写一个发货页，方便仓库人员优�
 </details>
 
 <details>
-<summary><b>09</b>　间距用固定的几档。图里用了 4px、12px、24px，分别隔开不同层次的内容。</summary>
+<summary><b>10</b>　间距用固定的几档。图里用了 4px、12px、24px，分别隔开不同层次的内容。</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/spacing-dark.png">
@@ -170,7 +181,7 @@ $humanize-ui 用项目现有的组件写一个发货页，方便仓库人员优�
 </details>
 
 <details>
-<summary><b>10</b>　统一表单控件的外观，保留原生的键盘操作和焦点提示。</summary>
+<summary><b>11</b>　统一表单控件的外观，保留原生的键盘操作和焦点提示。</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/form-dark.png">
@@ -183,7 +194,7 @@ $humanize-ui 用项目现有的组件写一个发货页，方便仓库人员优�
 ### 视觉层级与信息表达
 
 <details>
-<summary><b>11</b>　结账页先看清要付多少钱。优惠券和积分不用各占一块亮色背景。</summary>
+<summary><b>12</b>　结账时先让人看清要付多少钱。优惠券和积分的数字不用都标成亮蓝色。</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/focus-dark.png">
@@ -194,7 +205,7 @@ $humanize-ui 用项目现有的组件写一个发货页，方便仓库人员优�
 </details>
 
 <details>
-<summary><b>12</b>　标题层级和视觉层级分开处理。存储页最醒目的可以是已用容量。</summary>
+<summary><b>13</b>　标题层级和视觉层级分开处理。存储页最醒目的可以是已用容量。</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/hierarchy-dark.png">
@@ -205,7 +216,7 @@ $humanize-ui 用项目现有的组件写一个发货页，方便仓库人员优�
 </details>
 
 <details>
-<summary><b>13</b>　会议室换了，加重显示新地点就够了。</summary>
+<summary><b>14</b>　会议室换了，加重显示新地点就够了。</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/emphasis-dark.png">
@@ -216,7 +227,7 @@ $humanize-ui 用项目现有的组件写一个发货页，方便仓库人员优�
 </details>
 
 <details>
-<summary><b>14</b>　消息正文和发送时间用不同深浅的文字，两者都要能看清。</summary>
+<summary><b>15</b>　消息正文和发送时间用不同深浅的文字，两者都要能看清。</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/tone-dark.png">
@@ -227,7 +238,7 @@ $humanize-ui 用项目现有的组件写一个发货页，方便仓库人员优�
 </details>
 
 <details>
-<summary><b>15</b>　车票上把出发时间放在出发站下方，就可以省掉「出发时间」这个字段名。</summary>
+<summary><b>16</b>　车票上把出发时间放在出发站下方，就可以省掉「出发时间」这个字段名。</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/ticket-dark.png">
@@ -238,7 +249,7 @@ $humanize-ui 用项目现有的组件写一个发货页，方便仓库人员优�
 </details>
 
 <details>
-<summary><b>16</b>　给「待审核」留一个标签。作者、日期和评论数用普通文字。</summary>
+<summary><b>17</b>　给「待审核」留一个标签。作者、日期和评论数用普通文字。</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/badges-dark.png">
@@ -249,7 +260,7 @@ $humanize-ui 用项目现有的组件写一个发货页，方便仓库人员优�
 </details>
 
 <details>
-<summary><b>17</b>　PDF、PNG 和 JPG 是三种选择，给它们编号容易让人误以为有先后顺序。</summary>
+<summary><b>18</b>　PDF、PNG 和 JPG 是三种选择，给它们编号容易让人误以为有先后顺序。</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/numbers-dark.png">
@@ -262,7 +273,7 @@ $humanize-ui 用项目现有的组件写一个发货页，方便仓库人员优�
 ### 布局与空间关系
 
 <details>
-<summary><b>18</b>　把同一场活动的时间和地点排紧些，两场活动之间多留点空白。</summary>
+<summary><b>19</b>　把同一场活动的时间和地点排紧些，两场活动之间多留点空白。</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/group-dark.png">
@@ -273,7 +284,7 @@ $humanize-ui 用项目现有的组件写一个发货页，方便仓库人员优�
 </details>
 
 <details>
-<summary><b>19</b>　登录记录可以紧凑，提醒开关周围要留够操作空间。</summary>
+<summary><b>20</b>　登录记录可以紧凑，提醒开关周围要留够操作空间。</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/density-dark.png">
@@ -284,7 +295,7 @@ $humanize-ui 用项目现有的组件写一个发货页，方便仓库人员优�
 </details>
 
 <details>
-<summary><b>20</b>　设置项多时，试试把分组说明放左栏，控件放右栏。</summary>
+<summary><b>21</b>　设置项多时，试试把分组说明放左栏，控件放右栏。</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/columns-dark.png">
@@ -295,7 +306,7 @@ $humanize-ui 用项目现有的组件写一个发货页，方便仓库人员优�
 </details>
 
 <details>
-<summary><b>21</b>　把标题、列表和底部操作区放在一起看，检查它们的左右边缘是否对齐。</summary>
+<summary><b>22</b>　把标题、列表和底部操作区放在一起看，检查它们的左右边缘是否对齐。</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/align-dark.png">
@@ -306,7 +317,7 @@ $humanize-ui 用项目现有的组件写一个发货页，方便仓库人员优�
 </details>
 
 <details>
-<summary><b>22</b>　开关紧跟对应的设置项。两端对齐容易把两者推到屏幕两边。</summary>
+<summary><b>23</b>　开关紧跟对应的设置项。两端对齐容易把两者推到屏幕两边。</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/switches-dark.png">
@@ -317,7 +328,7 @@ $humanize-ui 用项目现有的组件写一个发货页，方便仓库人员优�
 </details>
 
 <details>
-<summary><b>23</b>　图标画布居中后，再看图形本身是否与文字对齐。</summary>
+<summary><b>24</b>　图标画布居中后，再看图形本身是否与文字对齐。</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/center-dark.png">
@@ -328,7 +339,7 @@ $humanize-ui 用项目现有的组件写一个发货页，方便仓库人员优�
 </details>
 
 <details>
-<summary><b>24</b>　收起重复的导航和统计，让首屏多显示几行文件。</summary>
+<summary><b>25</b>　收起重复的导航和统计，让首屏多显示几行文件。</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/workspace-dark.png">
@@ -339,7 +350,7 @@ $humanize-ui 用项目现有的组件写一个发货页，方便仓库人员优�
 </details>
 
 <details>
-<summary><b>25</b>　正文需要限制行宽，日历的时间轴却可以铺满整页。</summary>
+<summary><b>26</b>　正文需要限制行宽，日历的时间轴却可以铺满整页。</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/width-dark.png">
@@ -350,7 +361,7 @@ $humanize-ui 用项目现有的组件写一个发货页，方便仓库人员优�
 </details>
 
 <details>
-<summary><b>26</b>　头像可以横跨封面和资料区，不必单独占一行。</summary>
+<summary><b>27</b>　头像可以横跨封面和资料区，不必单独占一行。</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/profile-dark.png">
@@ -363,7 +374,7 @@ $humanize-ui 用项目现有的组件写一个发货页，方便仓库人员优�
 ### 配色
 
 <details>
-<summary><b>27</b>　先定一组色阶，再从中选出按钮的默认、悬停和按下颜色。</summary>
+<summary><b>28</b>　先定一组色阶，再从中选出按钮的默认、悬停和按下颜色。</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/scale-dark.png">
@@ -374,7 +385,7 @@ $humanize-ui 用项目现有的组件写一个发货页，方便仓库人员优�
 </details>
 
 <details>
-<summary><b>28</b>　主题色可以取自产品本身。花店用叶片的绿色就很合适。</summary>
+<summary><b>29</b>　主题色可以取自产品本身。花店用叶片的绿色就很合适。</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/theme-dark.png">
@@ -385,7 +396,7 @@ $humanize-ui 用项目现有的组件写一个发货页，方便仓库人员优�
 </details>
 
 <details>
-<summary><b>29</b>　预算表里只有超支的那一项标红，一眼就能找到。</summary>
+<summary><b>30</b>　预算表里只有超支的那一项标红，一眼就能找到。</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/accent-dark.png">
@@ -396,7 +407,7 @@ $humanize-ui 用项目现有的组件写一个发货页，方便仓库人员优�
 </details>
 
 <details>
-<summary><b>30</b>　把红色留给最后一步的「删除文件」按钮，取消按钮用普通样式。</summary>
+<summary><b>31</b>　把红色留给最后一步的「删除文件」按钮，取消按钮用普通样式。</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/danger-dark.png">
@@ -407,7 +418,7 @@ $humanize-ui 用项目现有的组件写一个发货页，方便仓库人员优�
 </details>
 
 <details>
-<summary><b>31</b>　渐变放在专辑封面里，页面背景和标题保持纯色。</summary>
+<summary><b>32</b>　渐变放在专辑封面里，页面背景和标题保持纯色。</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/gradient-dark.png">
@@ -420,7 +431,7 @@ $humanize-ui 用项目现有的组件写一个发货页，方便仓库人员优�
 ### 字体、文本与表格
 
 <details>
-<summary><b>32</b>　书名可以用宋体，页码用等宽数字逐行对齐。</summary>
+<summary><b>33</b>　书名可以用宋体，页码用等宽数字逐行对齐。</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/fonts-dark.png">
@@ -431,7 +442,7 @@ $humanize-ui 用项目现有的组件写一个发货页，方便仓库人员优�
 </details>
 
 <details>
-<summary><b>33</b>　用字体、字距和留白区分标题层级，去掉标题上方重复的图标和徽章。</summary>
+<summary><b>34</b>　用字体、字距和留白区分标题层级，去掉标题上方重复的图标和徽章。</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/titles-dark.png">
@@ -442,7 +453,7 @@ $humanize-ui 用项目现有的组件写一个发货页，方便仓库人员优�
 </details>
 
 <details>
-<summary><b>34</b>　控制正文行宽。行越长，行距可适当放宽，大号粗标题则可以收紧。</summary>
+<summary><b>35</b>　控制正文行宽。行越长，行距可适当放宽，大号粗标题则可以收紧。</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/leading-dark.png">
@@ -453,7 +464,7 @@ $humanize-ui 用项目现有的组件写一个发货页，方便仓库人员优�
 </details>
 
 <details>
-<summary><b>35</b>　多行说明左对齐，让每一行从同一位置开始。</summary>
+<summary><b>36</b>　多行说明左对齐，让每一行从同一位置开始。</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/paragraph-dark.png">
@@ -464,7 +475,7 @@ $humanize-ui 用项目现有的组件写一个发货页，方便仓库人员优�
 </details>
 
 <details>
-<summary><b>36</b>　退改条件要看得清。用灰度区分主次，保留正常字号。</summary>
+<summary><b>37</b>　退改条件要看得清。用灰度区分主次，保留正常字号。</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/small-dark.png">
@@ -475,18 +486,18 @@ $humanize-ui 用项目现有的组件写一个发货页，方便仓库人员优�
 </details>
 
 <details>
-<summary><b>37</b>　文件名很长时，优先省略中段，把初稿、送印稿的版本号和扩展名留在末尾。</summary>
+<summary><b>38</b>　两份文件都以 v7.pdf 结尾。省略中间一段，把「给客户」和「内部吐槽」留下来。</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/filename-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="docs/images/filename-light.png">
-  <img alt="改进前，看不出该发哪一份。改进后，保留版本号和扩展名。" src="docs/images/filename-light.png" width="844">
+  <img alt="改进前，两个文件名只剩相同的开头。改进后，末尾分别显示「给客户_v7.pdf」和「内部吐槽_v7.pdf」。" src="docs/images/filename-light.png" width="844">
 </picture>
 
 </details>
 
 <details>
-<summary><b>38</b>　金额右对齐，商品规格放到品名下方，给第二行留足高度。</summary>
+<summary><b>39</b>　金额右对齐，商品规格放到品名下方，给第二行留足高度。</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/table-dark.png">
@@ -499,7 +510,7 @@ $humanize-ui 用项目现有的组件写一个发货页，方便仓库人员优�
 ### 边框、圆角与阴影
 
 <details>
-<summary><b>39</b>　菜名、数量和金额各自对齐，合计行加浅底色，每道菜就不用单独画框了。</summary>
+<summary><b>40</b>　菜名、数量和金额各自对齐，合计行加浅底色，每道菜就不用单独画框了。</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/borders-dark.png">
@@ -510,7 +521,7 @@ $humanize-ui 用项目现有的组件写一个发货页，方便仓库人员优�
 </details>
 
 <details>
-<summary><b>40</b>　左侧彩条用来提示邮件漏了附件，标题和正文不需要跟着加。</summary>
+<summary><b>41</b>　左侧彩条用来提示邮件漏了附件，标题和正文不需要跟着加。</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/stripe-dark.png">
@@ -521,7 +532,7 @@ $humanize-ui 用项目现有的组件写一个发货页，方便仓库人员优�
 </details>
 
 <details>
-<summary><b>41</b>　圆角大小跟着控件尺寸走，输入框和按钮不必全做成胶囊形。</summary>
+<summary><b>42</b>　圆角大小跟着控件尺寸走，输入框和按钮不必全做成胶囊形。</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/radius-dark.png">
@@ -532,7 +543,7 @@ $humanize-ui 用项目现有的组件写一个发货页，方便仓库人员优�
 </details>
 
 <details>
-<summary><b>42</b>　圆角容器尽量不超过两层。歌单里的曲目靠封面和对齐就能分清。</summary>
+<summary><b>43</b>　圆角容器尽量不超过两层。歌单里的曲目靠封面和对齐就能分清。</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/nested-dark.png">
@@ -543,7 +554,7 @@ $humanize-ui 用项目现有的组件写一个发货页，方便仓库人员优�
 </details>
 
 <details>
-<summary><b>43</b>　阴影用来交代谁浮在上面。排序菜单展开时，下面的列表不用投影。</summary>
+<summary><b>44</b>　阴影用来交代谁浮在上面。排序菜单展开时，下面的列表不用投影。</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/shadow-dark.png">
@@ -556,7 +567,7 @@ $humanize-ui 用项目现有的组件写一个发货页，方便仓库人员优�
 ### 图标、图片与装饰
 
 <details>
-<summary><b>44</b>　小图标放大后线条容易过粗，大尺寸可以换成细节更丰富的插画。</summary>
+<summary><b>45</b>　小图标放大后线条容易过粗，大尺寸可以换成细节更丰富的插画。</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/iconSize-dark.png">
@@ -567,7 +578,7 @@ $humanize-ui 用项目现有的组件写一个发货页，方便仓库人员优�
 </details>
 
 <details>
-<summary><b>45</b>　工具栏只给当前选中的图标加底色。</summary>
+<summary><b>46</b>　工具栏只给当前选中的图标加底色。</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/iconBox-dark.png">
@@ -578,7 +589,7 @@ $humanize-ui 用项目现有的组件写一个发货页，方便仓库人员优�
 </details>
 
 <details>
-<summary><b>46</b>　图片边缘和背景接近时，加一条细边框。亮色和暗色下都看一遍。</summary>
+<summary><b>47</b>　图片边缘和背景接近时，加一条细边框。亮色和暗色下都看一遍。</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/edges-dark.png">
@@ -589,7 +600,7 @@ $humanize-ui 用项目现有的组件写一个发货页，方便仓库人员优�
 </details>
 
 <details>
-<summary><b>47</b>　装饰可以只为好看。给电影票加上齿孔和票根，比通用的渐变图标更贴切。</summary>
+<summary><b>48</b>　电影票上加一排齿孔，留一截票根。装饰也可以单纯为了好看。</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/decoration-dark.png">
@@ -602,7 +613,7 @@ $humanize-ui 用项目现有的组件写一个发货页，方便仓库人员优�
 ### 交互与操作
 
 <details>
-<summary><b>48</b>　导航链接可以省去箭头，正文里的链接要在鼠标移上去之前就能认出来。</summary>
+<summary><b>49</b>　导航链接可以省去箭头，正文里的链接要在鼠标移上去之前就能认出来。</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/links-dark.png">
@@ -613,7 +624,7 @@ $humanize-ui 用项目现有的组件写一个发货页，方便仓库人员优�
 </details>
 
 <details>
-<summary><b>49</b>　发布、存草稿、取消三个操作里，只突出「发布」。</summary>
+<summary><b>50</b>　发布、存草稿、取消三个操作里，只突出「发布」。</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/priority-dark.png">
@@ -624,7 +635,7 @@ $humanize-ui 用项目现有的组件写一个发货页，方便仓库人员优�
 </details>
 
 <details>
-<summary><b>50</b>　「运输中」只是状态，别把它画得比「查看配送详情」更像按钮。</summary>
+<summary><b>51</b>　「运输中」只是状态，别把它画得比「查看配送详情」更像按钮。</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/affordance-dark.png">
@@ -635,7 +646,7 @@ $humanize-ui 用项目现有的组件写一个发货页，方便仓库人员优�
 </details>
 
 <details>
-<summary><b>51</b>　相册改名，直接在列表里改就行，省去两层弹窗。</summary>
+<summary><b>52</b>　相册改名，直接在列表里改就行，省去两层弹窗。</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/modal-dark.png">
@@ -646,7 +657,36 @@ $humanize-ui 用项目现有的组件写一个发货页，方便仓库人员优�
 </details>
 
 <details>
-<summary><b>52</b>　在待办事项旁放一个复选框，勾选完成时不用离开列表。</summary>
+<summary><b>53</b>　跳页只要填一个页码，弹窗没必要占半个屏幕。菜单和抽屉也要按内容调整。</summary>
+
+工具菜单紧挨着按钮展开。点在文字右边的空白处，也能选中这一行。
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/reader-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="docs/images/reader-light.png">
+  <img alt="改进前，点在「目录」右边的空白处没有反应。改进后，鼠标移到这里就会高亮整行，点击即可打开目录。" src="docs/images/reader-light.png" width="844">
+</picture>
+
+目录抽屉里，页码靠右对齐，当前读到的章节用底色标出来。
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/reader-contents-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="docs/images/reader-contents-light.png">
+  <img alt="改进前，页码紧跟章名。改进后，页码靠右排成一列，正在阅读的「写在前面」和第 86 页一同高亮。" src="docs/images/reader-contents-light.png" width="844">
+</picture>
+
+跳页弹窗的大小由输入框和按钮决定。总页数放在输入框旁边。
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/reader-jump-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="docs/images/reader-jump-light.png">
+  <img alt="改进前，跳页弹窗几乎盖住整页。改进后，弹窗缩小，输入框旁显示总页数。" src="docs/images/reader-jump-light.png" width="844">
+</picture>
+
+</details>
+
+<details>
+<summary><b>54</b>　在待办事项旁放一个复选框，勾选完成时不用离开列表。</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/steps-dark.png">
@@ -657,7 +697,7 @@ $humanize-ui 用项目现有的组件写一个发货页，方便仓库人员优�
 </details>
 
 <details>
-<summary><b>53</b>　保存成功就在原按钮上显示「已保存」，少弹一次通知。</summary>
+<summary><b>55</b>　保存成功就在原按钮上显示「已保存」，少弹一次通知。</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/toast-dark.png">
@@ -668,7 +708,7 @@ $humanize-ui 用项目现有的组件写一个发货页，方便仓库人员优�
 </details>
 
 <details>
-<summary><b>54</b>　搜索无结果时提供「清空搜索」，首次使用时提供「新建收藏夹」。</summary>
+<summary><b>56</b>　搜索无结果时提供「清空搜索」，首次使用时提供「新建收藏夹」。</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/empty-dark.png">
