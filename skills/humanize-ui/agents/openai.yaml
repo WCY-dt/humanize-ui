@@ -1,0 +1,4 @@
+interface:
+  display_name: "Humanize UI"
+  short_description: "Design and review SaaS interfaces with 54 practical checks"
+  default_prompt: "Use $humanize-ui to review this SaaS page for generic UI patterns and prioritize concrete fixes."
